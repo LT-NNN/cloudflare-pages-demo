@@ -2,6 +2,11 @@
 
 纯 HTML / CSS / JS 静态站点，用于演示 Cloudflare Pages 免费部署。
 
+## 已上线页面
+
+- 站点首页：`/`
+- 51 单片机题库（282 道）：`/mcu-quiz/`
+
 ## 本地预览
 
 直接用浏览器打开 `index.html` 即可。
